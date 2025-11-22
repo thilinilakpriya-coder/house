@@ -1,0 +1,275 @@
+.register-wrapper {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.register-left {
+  flex: 1;
+  background: url('https://images.unsplash.com/photo-1605902711622-cfb43c443e39?auto=format&fit=crop&w=800&q=80') center/cover no-repeat;
+  position: relative;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.register-left-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  border-radius: 0 0 0 20px;
+}
+
+.register-left-content {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+}
+
+.register-logo-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #b57d0a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px auto;
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+}
+
+.left-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.left-subtitle {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* RIGHT SIDE */
+.register-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #f7f7f7;
+}
+
+.register-box {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.reg-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.reg-subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* SOCIAL BUTTONS */
+.social-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: #fff;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.social-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+/* DIVIDER */
+.divider-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.divider-row .line {
+  flex: 1;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.form-area label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-area input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.form-area input:focus {
+  border-color: #b57d0a;
+}
+
+.terms-row {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;    /* vertical center */
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 12px;
+}
+
+
+.link {
+  color: #b57d0a;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #b57d0a;
+  color: #fff;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #8c5802;
+}
+
+.bottom-login {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 15px;
+}
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .register-wrapper {
+    flex-direction: column;
+  }
+
+  .register-left,
+  .register-right {
+    flex: unset;
+    width: 100%;
+    min-height: 300px;
+    padding: 20px;
+  }
+
+  .register-left {
+    border-radius: 0 0 0 0;
+    text-align: center;
+  }
+
+  .register-left-overlay {
+    border-radius: 0;
+  }
+
+  .register-left-content {
+    padding: 10px;
+  }
+
+  .register-logo-circle {
+    width: 60px;
+    height: 60px;
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .left-title {
+    font-size: 20px;
+  }
+
+  .left-subtitle {
+    font-size: 12px;
+  }
+
+  .register-box {
+    padding: 20px;
+    box-shadow: none;
+    border-radius: 6px;
+  }
+
+  .reg-title {
+    font-size: 22px;
+  }
+
+  .reg-subtitle {
+    font-size: 12px;
+  }
+
+  .social-btn {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .form-area input {
+    padding: 8px;
+  }
+
+  .submit-btn {
+    padding: 10px 0;
+  }
+
+  .bottom-login {
+    font-size: 10px;
+  }
+}
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .terms-row {
+    flex-direction: column; /* stack vertically */
+    align-items: center;    /* center horizontally */
+    text-align: center;
+    gap: 5px;
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+}

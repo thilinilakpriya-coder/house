@@ -1,0 +1,191 @@
+/* Cart.module.css */
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+}
+
+/* Headings */
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.cartTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+
+.cartTable th,
+.cartTable td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.productInfo img {
+  border-radius: 8px;
+}
+
+/* Quantity */
+.quantitySelector {
+  display: flex;
+  align-items: center;
+}
+
+.quantityBtn {
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.quantityBtn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Remove button */
+.removeBtn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: #ff4d4f;
+}
+
+.removeBtn:hover {
+  color: #ff0000;
+}
+
+/* Summary */
+.summary {
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.totalAmount {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Promo code */
+.promoInput {
+  padding: 8px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.promoBtn {
+  padding: 8px 12px;
+  border: none;
+  background-color: #222;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.promoBtn:disabled {
+  background-color: green;
+}
+
+/* Buttons */
+.checkoutBtn {
+  width: 100%;
+  padding: 12px;
+  background-color: #222;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.checkoutBtn:hover {
+  background-color: #444;
+}
+
+/* Empty cart */
+.emptyCart {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.emptyCartBtn {
+  padding: 10px 20px;
+  background-color: #222;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.emptyCartBtn:hover {
+  background-color: #444;
+}
+
+/* Notification */
+.notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  color: #fff;
+  border-radius: 6px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease-in-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.success {
+  background-color: green;
+}
+
+.error {
+  background-color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cartTable th,
+  .cartTable td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .summary {
+    padding: 15px;
+  }
+
+  .promoInput {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .promoBtn {
+    width: 100%;
+  }
+
+  .quantitySelector {
+    gap: 5px;
+  }
+}

@@ -1,0 +1,52 @@
+/* Remove default Vite styles, keep container max-width */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f8f5;
+}
+
+/* Logo */
+.logo {
+  height: 4.5rem;
+  transition: filter 0.3s;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #f2b90daa);
+}
+
+/* Product Thumbnails hover */
+.thumbnailBtn {
+  transition: all 0.3s ease-in-out;
+}
+.thumbnailBtn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Size button hover */
+.sizeBtn {
+  transition: all 0.3s ease-in-out;
+}
+.sizeBtn:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Review Images */
+.reviewImage {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 0.75rem;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Related products hover effect */
+.relatedItem {
+  transition: all 0.3s ease-in-out;
+}
+.relatedItem:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
